@@ -12,5 +12,5 @@ For information related to using Sidekick application, please check [our website
 * Project management
   * Labels
   * Milestones
-* [Milestones](#)
+* [Milestones](Milestones)
 * Contributing
